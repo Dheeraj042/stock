@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --background: #0B0F19;
+  --foreground: #ffffff;
+  --electric-blue: #3B82F6;
+  --emerald-green: #10B981;
+  --soft-purple: #8B5CF6;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-electric-blue: var(--electric-blue);
+  --color-emerald-green: var(--emerald-green);
+  --color-soft-purple: var(--soft-purple);
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+}
+
+* {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+.glassmorphism {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #3B82F6, #8B5CF6);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.glow-effect {
+  box-shadow: 0 0 30px rgba(59, 130, 246, 0.3);
+}
